@@ -119,6 +119,7 @@ button.addEventListener("click", async () => {
 
 [[Port Service Enumeration]]
 [[21 FTP]]
+[[139 445 SMB]]
 
 #### Initial access stuck
 
