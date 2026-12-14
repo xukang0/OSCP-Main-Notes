@@ -7,30 +7,6 @@ const command = `rpcclient -U "" -N ${ip}`;
 
 dv.paragraph("```bash\n" + command + "\n```");
 ```
-```
-rpcclient> enumdomusers
-```
-
-```
-rpcclient> enumdomgroups
-```
-
-```
-rpcclient> queryuser 0x1f4
-```
-
-# enum4linux-ng
-enum4linux-ng -A 10.10.10.X
-
----
-#### Anonymous login
-```dataviewjs
-const page = dv.page("Synced OSCP Notes/Top/Active Machine");const ip = page?.IP ?? "NO IP FOUND";
-
-const command = `rpcclient -U '' -N ${ip}`;
-
-dv.paragraph("```bash\n" + command + "\n```");
-```
 ```dataviewjs
 const page = dv.page("Synced OSCP Notes/Top/Active Machine");const ip = page?.IP ?? "NO IP FOUND";
 
@@ -43,15 +19,26 @@ dv.paragraph("```bash\n" + command + "\n```");
 rpcclient -U 'DOMAIN/USER%PASS' <DC_IP>
 ```
 
--> `srvinfo` - Server information.  
--> `enumdomains` - Enumerate all domains that are deployed in the network.  
--> `querydominfo` - Provides domain, server, and user information of deployed domains.  
--> `netshareenumall` - Enumerates all available shares.  
--> `netsharegetinfo` share - Provides information about a specific share.  
--> `enumdomusers` - Enumerates all domain users.  
--> `queryuser {RID}` - Provides information about a specific user.  
--> `querygroup {RID}` - Provides information about a specific group
+```
+rpcclient> enumdomusers
+```
 
+```
+rpcclient> queryuser 0x1f4
+```
+
+|                           |                                                                    |
+| ------------------------- | ------------------------------------------------------------------ |
+| `srvinfo`                 | Server information.                                                |
+| `enumdomains`             | Enumerate all domains that are deployed in the network.            |
+| `querydominfo`            | Provides domain, server, and user information of deployed domains. |
+| `netshareenumall`         | Enumerates all available shares.                                   |
+| `netsharegetinfo <share>` | Provides information about a specific share.                       |
+| `enumdomusers`            | Enumerates all domain users.                                       |
+| `queryuser <RID>`         | Provides information about a specific user.                        |
+| `querygroup <RID>`        | Provides information about a specific group                        |
+
+---
 
 # Net RPC Cmds
 # 1. Enumerate domain users
