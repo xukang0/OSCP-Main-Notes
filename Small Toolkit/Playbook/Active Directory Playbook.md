@@ -125,7 +125,7 @@ button.addEventListener("click", async () => {
 [[Port Service Enumeration]]
 Nmap + Web
 Initial Domain Enumeration > [[NetExec]]
-RPC Domain Enumeration > [[135 RPC]]
+RPC Domain Enumeration > [[445 MSRPC]]
 SMB Share Enumeration > [[139 445 SMB]]
 [[LDAP Enumeration]]
 

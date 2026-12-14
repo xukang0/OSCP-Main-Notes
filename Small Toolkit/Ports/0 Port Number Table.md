@@ -16,7 +16,7 @@
 | 110       | TCP      | [[110 POP3]]                                                            | Email retrieval                                                                      |     |
 | 111       | TCP/UDP  | [[111 RPCBind]]                                                         | Common on Linux; OSCP: NFS enumeration                                               |     |
 | 123       | UDP      | [[123 NTP\|NTP]]                                                        | Time synchronization                                                                 |     |
-| 135       | TCP      | [[135 RPC]]                                                             | Microsoft Remote Procedure Call Service                                              |     |
+| 135       | TCP      | [[445 MSRPC]]                                                           | Microsoft Remote Procedure Call Service                                              |     |
 | 137       | UDP      | NetBIOS Name Service                                                    | Windows name resolution; enumeration with nbtscan                                    |     |
 | 138       | UDP      | NetBIOS Datagram                                                        | Windows LAN communication                                                            |     |
 | 139       | TCP      | NetBIOS Session [[139 445 SMB\|SMB]]                                    | SMB over NetBIOS; OSCP: Windows share enumeration                                    |     |
@@ -26,7 +26,7 @@
 | 179       | TCP      | BGP                                                                     | Border Gateway Protocol (rare for OSCP labs)                                         |     |
 | 389       | TCP/UDP  | [[389 LDAP\|LDAP]]                                                      | Directory services; OSCP: user enumeration                                           |     |
 | 443       | TCP      | HTTPS                                                                   | Secure web; OSCP: web app enumeration, SSL/TLS tests                                 |     |
-| 445       | TCP      | [[139 445 SMB\|SMB]]                                                    | Windows file sharing; OSCP: SMB enumeration, exploit                                 |     |
+| 445       | TCP      | [[139 445 SMB\|SMB]] [[445 MSRPC\|MSRPC]]                               | Windows file sharing; OSCP: SMB enumeration, exploit                                 |     |
 | 464       | TCP      | kpasswd                                                                 | Kerberos Change & Set Password Protocol                                              |     |
 | 465       | TCP      | [[465 SMTPS\|SMTPS]]                                                    | Secure SMTP                                                                          |     |
 | 514       | UDP      | Syslog                                                                  | Log collection                                                                       |     |

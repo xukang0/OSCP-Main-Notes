@@ -23,7 +23,6 @@ rpcclient> queryuser 0x1f4
 enum4linux-ng -A 10.10.10.X
 
 ---
-
 #### Anonymous login
 ```dataviewjs
 const page = dv.page("Synced OSCP Notes/Top/Active Machine");const ip = page?.IP ?? "NO IP FOUND";
@@ -122,13 +121,9 @@ net rpc password USERNAME 'NewPassword123!' \
 Here:
 
 - `USERNAME` = account whose password you want to change.
-    
 - `DOMAIN` = AD domain.
-    
 - `ADMINUSER` = account performing the operation.
-    
 - `DC_IP` = Domain Controller IP.
-    
 
 Requires appropriate password-change or reset permissions.
 
