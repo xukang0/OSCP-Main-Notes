@@ -118,6 +118,7 @@ button.addEventListener("click", async () => {
 # Linux
 
 [[Port Service Enumeration]]
+[[21 FTP]]
 
 #### Initial access stuck
 
