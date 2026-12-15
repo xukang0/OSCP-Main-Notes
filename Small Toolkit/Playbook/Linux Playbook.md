@@ -124,8 +124,13 @@ button.addEventListener("click", async () => {
 [[110 POP3]]
 [[143 993 IMAP]]
 [[139 445 SMB]]
-[[111 2049 NFS]]
+[[623 IPMI]]
+[[1433 MSSQL]]
+[[1521 Oracle TNS]]
+[[3306 MySQL]]
 
+[[111 2049 NFS]]
+[[161 SNMP]]
 #### Initial access stuck
 
 If SSH open, try name:name of any person you find

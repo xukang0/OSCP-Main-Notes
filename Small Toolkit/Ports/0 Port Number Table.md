@@ -36,6 +36,7 @@
 | 547       | UDP      | DHCPv6 Server                                                           | IPv6 Dynamic IP                                                                      |     |
 | 587       | TCP      | SMTP (Submission)                                                       | Outbound mail submission                                                             |     |
 | 593       | TCP      | RPC over HTTP                                                           | HTTP RPC Ephemeral Mapper                                                            |     |
+| 623       | TCP      | [[623 IPMI\|IPMI]]                                                      |                                                                                      |     |
 | 631       | TCP/UDP  | IPP / CUPS                                                              | Printing service                                                                     |     |
 | 636       | TCP      | LDAPS                                                                   | Secure LDAP                                                                          |     |
 | 989       | TCP      | FTPS Data                                                               | FTP over TLS                                                                         |     |
@@ -45,7 +46,7 @@
 | 1080      | TCP      | SOCKS Proxy                                                             | OSCP: pivoting and tunneling                                                         |     |
 | 1433      | TCP      | [[1433 MSSQL\|Microsoft SQL Server]]                                    | OSCP: database enumeration/exploitation                                              |     |
 | 1434      | UDP      | MS SQL Monitor                                                          | SQL Server discovery                                                                 |     |
-| 1521      | TCP      | Oracle DB                                                               | Database enumeration                                                                 |     |
+| 1521      | TCP      | [[1521 Oracle TNS\|Oracle DB]]                                          | Database enumeration                                                                 |     |
 | 1723      | TCP/UDP  | PPTP VPN                                                                | Legacy VPN                                                                           |     |
 | 1978      | TCP      | [[WifiMouse\|MouseServer.exe]]                                          |                                                                                      |     |
 | 2049      | TCP/UDP  | [[111 2049 NFS\|NFS]]                                                   | Linux/Unix file sharing; OSCP: enumeration/exploitation                              |     |
