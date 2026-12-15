@@ -14,7 +14,7 @@
 | 80        | TCP      | [[80 - WEB\|HTTP]] \| [[80 WebDAV]]                                     | Web services; OSCP: web app enumeration                                              |     |
 | 88        | TCP      | Kerberos                                                                | Kerberos Authen Protocol for secure, ticket-based network authentication (microsoft) |     |
 | 110       | TCP      | [[110 POP3]]                                                            | Email retrieval                                                                      |     |
-| 111       | TCP/UDP  | [[111 RPCBind]]                                                         | Common on Linux; OSCP: NFS enumeration                                               |     |
+| 111       | TCP/UDP  | [[111 2049 NFS]]                                                        | Common on Linux; OSCP: NFS enumeration                                               |     |
 | 123       | UDP      | [[123 NTP\|NTP]]                                                        | Time synchronization                                                                 |     |
 | 135       | TCP      | [[445 MSRPC]]                                                           | Microsoft Remote Procedure Call Service                                              |     |
 | 137       | UDP      | NetBIOS Name Service                                                    | Windows name resolution; enumeration with nbtscan                                    |     |
@@ -48,7 +48,7 @@
 | 1521      | TCP      | Oracle DB                                                               | Database enumeration                                                                 |     |
 | 1723      | TCP/UDP  | PPTP VPN                                                                | Legacy VPN                                                                           |     |
 | 1978      | TCP      | [[WifiMouse\|MouseServer.exe]]                                          |                                                                                      |     |
-| 2049      | TCP/UDP  | NFS                                                                     | Linux/Unix file sharing; OSCP: enumeration/exploitation                              |     |
+| 2049      | TCP/UDP  | [[111 2049 NFS\|NFS]]                                                   | Linux/Unix file sharing; OSCP: enumeration/exploitation                              |     |
 | 2082      | TCP      | cPanel                                                                  | Hosting control panel                                                                |     |
 | 2083      | TCP      | cPanel SSL                                                              | Secure hosting control panel                                                         |     |
 | 2095      | TCP      | Webmail                                                                 | Hosting email access                                                                 |     |

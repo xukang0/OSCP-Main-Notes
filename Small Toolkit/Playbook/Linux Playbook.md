@@ -119,7 +119,12 @@ button.addEventListener("click", async () => {
 
 [[Port Service Enumeration]]
 [[21 FTP]]
+[[25 SMTP]]
+[[53 DNS]]
+[[110 POP3]]
+[[143 993 IMAP]]
 [[139 445 SMB]]
+[[111 2049 NFS]]
 
 #### Initial access stuck
 
